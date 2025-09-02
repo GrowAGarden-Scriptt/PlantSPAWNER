@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/GrowAGarden-Scriptt/DinosaurEGG/refs/heads/main/DinosaurEgg"))()
